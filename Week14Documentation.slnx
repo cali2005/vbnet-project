@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="MyAppSetup/MyAppSetup.vdproj" Type="Installer" />
+  <Project Path="Week14Documentation/Week14Documentation.csproj" Id="a6e02800-95a7-4c34-a978-780b27ba5f22" />
+</Solution>
